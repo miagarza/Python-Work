@@ -39,8 +39,7 @@ class Tree():
     def __init__ (self):
         self.root = None
     
-    # this function takes in the input string expr and 
-    # creates the expression tree
+    # this function takes in the input string expr and creates the expression tree
     def create_tree (self, expr):
         tokens=expr.split()
         stack=Stack()
